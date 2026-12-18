@@ -1,6 +1,6 @@
 # Analise_Base_do_Spotify
 Repositório para análise de playlists no Spotify
-# Parceria ajuda uma música a estourar?
+# Música mais rápida é a mais ouvida?
 Análise de 948 hits do Spotify 2023 com Phyton (pandas e Ploty).
 
 ## Gráficos
